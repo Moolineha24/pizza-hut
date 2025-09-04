@@ -1,0 +1,5 @@
+[
+  { "name": "Margherita", "description": "Classic cheese and tomato", "price": 199 },
+  { "name": "Farmhouse", "description": "Veggies with mozzarella", "price": 249 },
+  { "name": "Pepperoni", "description": "Loaded with pepperoni slices", "price": 299 }
+]

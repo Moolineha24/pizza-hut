@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pizza Hut - Order Fresh Pizzas Online</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="Pizza Hut" />
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">Deals</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hot, Fresh & Delicious Pizza</h1>
+      <p>Craving pizza? Order now and get it delivered in 30 minutes!</p>
+      <button onclick="fetchPizzas()">View Our Menu</button>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <h2>Our Bestsellers</h2>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Pizzas will load here -->
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Pizza Hut. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
